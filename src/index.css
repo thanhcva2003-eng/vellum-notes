@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-surface: #f9f9f8;
+  --color-on-surface: #2e3433;
+  --color-on-surface-variant: #5a6060;
+  
+  --color-primary: #4f645b;
+  --color-primary-container: #d1e8dd;
+  --color-on-primary-container: #42564e;
+  
+  --color-secondary: #57615e;
+  --color-secondary-container: #dbe5e0;
+  
+  --color-outline: #767c7b;
+  --color-outline-variant: #adb3b2;
+  
+  --color-surface-container-low: #f2f4f3;
+  --color-surface-container: #ebefed;
+  --color-surface-container-high: #e5e9e8;
+  --color-surface-container-highest: #dee4e2;
+  --color-surface-container-lowest: #ffffff;
+
+  --radius-xl: 1.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans antialiased;
+  }
+}
+
+.glass {
+  @apply bg-surface/70 backdrop-blur-2xl border border-white/20;
+}
+
+.linen-texture {
+  background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB-r219cptsXj6pher-ankD_FiljplK4HeCwIzD4cA8R0bMmJaSMQB1bSWwUluIyl4egrUYnY_3IAt5h7asEGK3AARLmpX-QysOveSNgylsig6EkH9GzLnpFK1rmRoiHNtJGFTq6hfRQc9Bkx7mlfUqhYz9ZhVn7-zyATnYchzmUBcq2pSy3LcI79fcrzYQGnm3jnh8DFse3Wyu0pFI-6oo2gy3h5ubS_3Z5dxi2b2W7VPg2uBstXVAetA-VNt-jlBjEDhzd3QuQHHO");
+}
